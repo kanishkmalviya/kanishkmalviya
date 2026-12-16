@@ -1,0 +1,26 @@
+{
+  "username": "kanishkmalviya",
+  "name": "Kanishk Malviya",
+  "accent": "#d7ff3c",
+  "roles": ["Java & Spring Boot Developer", "Microservices Builder", "Full-Stack"],
+  "chips": ["@kanishkmalviya", "building scalable backends"],
+  "headlines": [
+    "I build scalable microservices with Java & Spring Boot.",
+    "Open source: SwipeBite, BookStack, JavAIForge.",
+    "Currently exploring distributed systems & AI integrations."
+  ],
+  "about": "Java and Spring Boot developer focused on microservices architecture, clean RESTful APIs, and full-stack web apps. I enjoy building real-world backend systems with Kafka, MySQL, and React.",
+  "now": "building SwipeBite and exploring distributed systems.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/kanishk-malviya", "url": "https://www.linkedin.com/in/kanishk-malviya-b13076280"},
+    {"kind": "github", "label": "GitHub", "handle": "@kanishkmalviya", "url": "https://github.com/kanishkmalviya"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "SwipeBite", "description": "Microservices food ordering platform with swipe discovery and real-time tracking.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "BookStack", "description": "Spring Boot microservices ecosystem for scalable digital library operations.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "JavAIForge", "description": "AI-powered Java quiz platform built with Spring Boot and Spring MVC.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "StudentSync", "description": "Spring MVC student management system with auth and MySQL.", "language": "Java", "language_color": "#b07219"}
+  ],
+  "tools": ["java", "spring", "mysql", "kafka", "ts", "react", "docker", "git"]
+}
